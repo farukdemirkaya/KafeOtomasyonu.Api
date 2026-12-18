@@ -1,0 +1,16 @@
+@adres = http://localhost:5123
+
+### Bütün ürünler (200)
+GET {{adres}}/urunler
+
+### Tek ürün (200)
+GET {{adres}}/urunler/2
+
+### Olmayan ürün (404)
+GET {{adres}}/urunler/99
+
+### Yeni ürün ekle (201)
+POST {{adres}}/urunler
+Content-Type: application/json
+
+{ "ad": "Mocha", "fiyat": 95 }
